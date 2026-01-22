@@ -1,0 +1,11 @@
+Name: Obikudo Emmanuel
+
+Matric Number: 22CG031896
+
+Algorithm: Support Vector Machine (SVM)
+
+Persistence Method: Pickle
+
+Live URL: flvcfzob6t5umb2ihu54px.streamlit.app
+
+GitHub Link: https:https://github.com/Kudokage/Wine-Cultivar-Origin-Prediction-System
